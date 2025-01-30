@@ -87,8 +87,9 @@ Se completa la estructura inicial de la Wiki.
 ## 🔄 Retrospective Sprint 0
 * Fecha: 30/01/2025
 * Participantes: Todo el equipo
-Link
-####[https://ideaboardz.com/for/Retrospective%20Sprint%200/5478758](IdeaBoardz Retrospective Sprint 0)
+###Link
+* [https://ideaboardz.com/for/Retrospective%20Sprint%200/5478758](IdeaBoardz Retrospective Sprint 0)
+
 #### *** Resumen**
 * **¿Qué salió bien?**
 * ✅ Se completaron las historias de usuario y criterios de aceptación.
