@@ -1,0 +1,32 @@
+# Sprint 0:
+## Planning
+###Presentes: Scrum Master - Developer
+### Objetivo
+
+**Definir el alcance del Sprint 0, priorizar tareas y establecer criterios de éxito.**
+
+### Backlog del Sprint 0
+**Sprint 0**
+_Fecha de cierre: 30/01/2024 23:59hs_
+1. Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.
+2. Evaluar el contenido y distribución previa de la tienda para que se adecue al nuevo desarrollo de e-commerce / carrito de
+compras, analizando los requerimientos necesarios.
+3. Plantear Historias de Usuarios en base a los requerimientos del proyecto teniendo en cuenta una redacción y nomenclatura
+adecuada, ej “#US01 Como usuario quiero registrarme en el sitio web para comprar uno o varios productos” y su respectivos
+criterios de aceptación. 
+4. Definir la documentación del proyecto mediante el documento IEEE830.
+5. Crear un proyecto estilo Kanban en GitHub.
+6. Definir la estructura de páginas en la Wiki del repositorio en GitHub a fin de poder documentar: Nombre y apellido de los
+integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective
+(para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento IEEE830 del proyecto.
+**Rúbricas de valoración Sprint 0**
+* Logra conectarse al repositorio GitHub (colaboradores).
+* Logra agregar Issues como Historia de Usuarios.
+* Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
+* Logra evidenciar trabajo individual: queda registro de participación de todos los miembros del grupo. Ej. en las ceremonias,
+escritura de documentos IEEE830, etc.
+Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo
+* Respeta Nomenclatura de las issues sugeridas
+* Asigna y distribuye issues a cada miembro del equipo:
+* Logra documentar el proyecto mediante en IEEE 830 para el cliente: más requerimientos.
+* Utiliza kanban (Product Backlog, ToDo, In process, Finished).
