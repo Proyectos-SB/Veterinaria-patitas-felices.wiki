@@ -90,7 +90,7 @@ Se completa la estructura inicial de la Wiki.
 * _Participantes: Todo el equipo_
 
 * ### Link Tablero
-[https://ideaboardz.com/for/Retrospective%20Sprint%200/5478758](IdeaBoardz Retrospective Sprint 0)
+[IdeaBoardz Retrospective Sprint 0](https://ideaboardz.com/for/Retrospective%20Sprint%200/5478758)
 
 #### * **Resumen**
 * **¿Qué salió bien?**
