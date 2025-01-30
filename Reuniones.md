@@ -71,9 +71,9 @@ Se completa la estructura inicial de la Wiki.
 ### Participantes: Equipo de Desarrollo, Scrum Master
 
 **Demostración de los Entregables**
-✔ Documento IEEE 830 con requisitos funcionales y no funcionales.
-✔ Historias de usuario con criterios de aceptación documentados.
-✔ Wiki inicial con guía del proyecto y documentación técnica.
+* ✔ Documento IEEE 830 con requisitos funcionales y no funcionales.
+* ✔ Historias de usuario con criterios de aceptación documentados.
+* ✔ Wiki inicial con guía del proyecto y documentación técnica.
 
 **Feedback del Scrum**
 * Se solicita mejorar la claridad en algunos criterios de aceptación.
