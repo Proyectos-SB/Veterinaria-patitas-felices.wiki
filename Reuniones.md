@@ -84,3 +84,20 @@ Se completa la estructura inicial de la Wiki.
 * Comenzar con el desarrollo inicial en Sprint 1.
 
 ***
+## 🔄 Retrospective Sprint 0
+* Fecha: 30/01/2025
+* Participantes: Todo el equipo
+
+* **¿Qué salió bien?**
+* ✅ Se completaron las historias de usuario y criterios de aceptación.
+* ✅ La Wiki está organizada desde el inicio.
+* ✅ Buena colaboración en la redacción de requisitos.
+
+* **¿Qué se puede mejorar?**
+* ⚠ Se tomó más tiempo del previsto en la documentación.
+* ⚠ Algunos criterios de aceptación no fueron claros al principio.
+
+* **Acciones para mejorar en el Sprint 1**
+* 📌 Mejorar la estimación de tiempos para la documentación.
+* 📌 Validar historias de usuario con el equipo antes de escribir criterios de aceptación.
+
