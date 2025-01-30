@@ -11,6 +11,7 @@ Este wiki documenta todo lo relacionado al proyecto de un Sitio Web de una Veter
 * Typescript, 
 * CSS.
 
+## Desarrollador:  Santiago Nicolas Bertorello
 
 
  
