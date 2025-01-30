@@ -1,13 +1,15 @@
 # Sprint 0:
-## Planning
+## Planning 30/01/2025
+ 
  ### Presentes: Scrum Master - Developer
+ 
  ### Objetivo
 
 **Definir el alcance del Sprint 0, priorizar tareas y establecer criterios de éxito.**
 
  ### Backlog del Sprint 0
 **Sprint 0**
-_Fecha de cierre: 30/01/2024 23:59hs_
+_Fecha de cierre: 30/01/2025 23:59hs_
 1. Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.
 2. Evaluar el contenido y distribución previa de la tienda para que se adecue al nuevo desarrollo de e-commerce / carrito de
 compras, analizando los requerimientos necesarios.
@@ -30,3 +32,7 @@ Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospec
 * Asigna y distribuye issues a cada miembro del equipo:
 * Logra documentar el proyecto mediante en IEEE 830 para el cliente: más requerimientos.
 * Utiliza kanban (Product Backlog, ToDo, In process, Finished).
+
+***
+
+
