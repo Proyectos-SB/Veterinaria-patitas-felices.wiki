@@ -1,13 +1,13 @@
 # Sprint 0:
 ## 📌Planning 23/01/2025
  
- ### Presentes: Scrum Master - Developer
+ #### Presentes: Scrum Master - Developer
  
- ### Objetivo
+ #### Objetivo
 
 **Definir el alcance del Sprint 0, priorizar tareas y establecer criterios de éxito.**
 
- ### Backlog del Sprint 0
+ #### Backlog del Sprint 0
 **Sprint 0**
 _Fecha de cierre: 30/01/2025 23:59hs_
 1. Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.
@@ -43,23 +43,23 @@ Se inicia las primeras historias de usuario.
 
 ***
 
-### Día 2 27/01/2025
-#### Presentes: Scrum Master - Developer
+#### Día 2 27/01/2025
+##### Presentes: Scrum Master - Developer
 Se completan tres historias de usuario con criterios de aceptación.
 Se avanza en la sección de requisitos del IEEE 830.
 Se configura la Wiki en el repositorio del proyecto.
 
 ***
 
-### Día 3 28/01/2025
-#### Presentes: Scrum Master - Developer
+#### Día 3 28/01/2025
+##### Presentes: Scrum Master - Developer
 Se revisan y ajustan los criterios de aceptación de las historias de usuario.
 Se avanza en la definición de requisitos no funcionales.
 
 ***
 
-### Día 4 29/01/2025
-#### Presentes: Scrum Master - Developer
+#### Día 4 29/01/2025
+##### Presentes: Scrum Master - Developer
 Se realizan ajustes en la documentación IEEE 830 tras feedback del equipo.
 Se finalizan las historias de usuario priorizadas.
 Se completa la estructura inicial de la Wiki.
@@ -68,7 +68,7 @@ Se completa la estructura inicial de la Wiki.
 ***
 ## 🎯Review Sprint 0 - 30/01/2025
 
-### Participantes: Equipo de Desarrollo, Scrum Master
+#### Participantes: Equipo de Desarrollo, Scrum Master
 
 **Demostración de los Entregables**
 * ✔ Documento IEEE 830 con requisitos funcionales y no funcionales.
@@ -89,10 +89,10 @@ Se completa la estructura inicial de la Wiki.
 * _Fecha: 30/01/2025_
 * _Participantes: Todo el equipo_
 
-* ### Link Tablero
+* #### Link Tablero
 [IdeaBoardz Retrospective Sprint 0](https://ideaboardz.com/for/Retrospective%20Sprint%200/5478758)
 
-#### * **Resumen**
+##### * **Resumen**
 * **¿Qué salió bien?**
 * ✅ Se completaron las historias de usuario y criterios de aceptación.
 * ✅ La Wiki está organizada desde el inicio.
