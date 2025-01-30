@@ -1,11 +1,11 @@
 # Sprint 0:
 ## Planning
-###Presentes: Scrum Master - Developer
-### Objetivo
+ ### Presentes: Scrum Master - Developer
+ ### Objetivo
 
 **Definir el alcance del Sprint 0, priorizar tareas y establecer criterios de éxito.**
 
-### Backlog del Sprint 0
+ ### Backlog del Sprint 0
 **Sprint 0**
 _Fecha de cierre: 30/01/2024 23:59hs_
 1. Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.
