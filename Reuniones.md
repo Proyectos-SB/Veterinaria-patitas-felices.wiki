@@ -34,5 +34,35 @@ Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospec
 * Utiliza kanban (Product Backlog, ToDo, In process, Finished).
 
 ***
+## Daily Scrum
+### Día 1 25/01/2025
+#### Presentes: Scrum Master - Developer
+Se asignan responsables para cada tarea.
+Se crea la estructura inicial del documento IEEE 830.
+Se inicia las primeras historias de usuario.
+
+***
+
+### Día 2 27/01/2025
+#### Presentes: Scrum Master - Developer
+Se completan tres historias de usuario con criterios de aceptación.
+Se avanza en la sección de requisitos del IEEE 830.
+Se configura la Wiki en el repositorio del proyecto.
+
+***
+
+### Día 3 28/01/2025
+#### Presentes: Scrum Master - Developer
+Se revisan y ajustan los criterios de aceptación de las historias de usuario.
+Se avanza en la definición de requisitos no funcionales.
+
+***
+
+### Día 4 29/01/2025
+#### #Presentes: Scrum Master - Developer
+Se realizan ajustes en la documentación IEEE 830 tras feedback del equipo.
+Se finalizan las historias de usuario priorizadas.
+Se completa la estructura inicial de la Wiki.
 
 
+***
