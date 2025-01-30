@@ -6,7 +6,8 @@ Este wiki documenta todo lo relacionado al proyecto de un Sitio Web de una Veter
 ### tecnologías, Frameworks: 
 * Angular, 
 * Django, 
-* MySQL, * Html, 
+* MySQL, 
+* Html, 
 * Typescript, 
 * CSS.
 
