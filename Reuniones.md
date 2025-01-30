@@ -59,7 +59,7 @@ Se avanza en la definición de requisitos no funcionales.
 ***
 
 ### Día 4 29/01/2025
-#### #Presentes: Scrum Master - Developer
+#### Presentes: Scrum Master - Developer
 Se realizan ajustes en la documentación IEEE 830 tras feedback del equipo.
 Se finalizan las historias de usuario priorizadas.
 Se completa la estructura inicial de la Wiki.
@@ -85,9 +85,11 @@ Se completa la estructura inicial de la Wiki.
 
 ***
 ## 🔄 Retrospective Sprint 0
-* Fecha: 30/01/2025
-* Participantes: Todo el equipo
-###Link
+
+* _Fecha: 30/01/2025_
+* _Participantes: Todo el equipo_
+
+* ### Link Tablero
 * [https://ideaboardz.com/for/Retrospective%20Sprint%200/5478758](IdeaBoardz Retrospective Sprint 0)
 
 #### *** Resumen**
