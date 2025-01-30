@@ -1,5 +1,5 @@
 # Sprint 0:
-## Planning 30/01/2025
+## Planning 23/01/2025
  
  ### Presentes: Scrum Master - Developer
  
