@@ -1,5 +1,5 @@
 # Sprint 0:
-## Planning 23/01/2025
+## 📌Planning 23/01/2025
  
  ### Presentes: Scrum Master - Developer
  
@@ -34,7 +34,7 @@ Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospec
 * Utiliza kanban (Product Backlog, ToDo, In process, Finished).
 
 ***
-## Daily Scrum
+## 🚀Daily Scrum
 ### Día 1 25/01/2025
 #### Presentes: Scrum Master - Developer
 Se asignan responsables para cada tarea.
@@ -66,7 +66,7 @@ Se completa la estructura inicial de la Wiki.
 
 
 ***
-## Review Sprint 0 - 30/01/2025
+## 🎯Review Sprint 0 - 30/01/2025
 
 ### Participantes: Equipo de Desarrollo, Scrum Master
 
