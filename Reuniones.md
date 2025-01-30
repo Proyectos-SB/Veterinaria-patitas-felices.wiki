@@ -21,7 +21,7 @@ criterios de aceptación.
 6. Definir la estructura de páginas en la Wiki del repositorio en GitHub a fin de poder documentar: Nombre y apellido de los
 integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective
 (para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento IEEE830 del proyecto.
-**Rúbricas de valoración Sprint 0**
+* **Rúbricas de valoración Sprint 0**
 * Logra conectarse al repositorio GitHub (colaboradores).
 * Logra agregar Issues como Historia de Usuarios.
 * Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
